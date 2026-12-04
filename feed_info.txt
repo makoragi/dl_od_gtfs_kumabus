@@ -1,2 +1,2 @@
 "feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version"
-"熊本バス","http://www.kuma-bus.co.jp/","ja","20261202","20270306","20261202_20261203"
+"熊本バス","http://www.kuma-bus.co.jp/","ja","20261202","20270307","20261202_20261204"
